@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Gaussian-generated / large calculation files
+*.chk
+*.fchk
+*.cube
+*.cub
+data/*.log
+data/*.out
+
+# Locally generated spectra
+artifacts/
